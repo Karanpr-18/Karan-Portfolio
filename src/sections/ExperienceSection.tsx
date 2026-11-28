@@ -10,7 +10,6 @@ import {
   Download,
   Award,
   Building2,
-  FileText,
   TrendingUp,
   Cpu,
   Layers,
@@ -373,25 +372,27 @@ export const ExperienceSection: React.FC = () => {
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, y: -15 }}
                 transition={{ duration: 0.3, ease: 'easeOut' }}
-                className="space-y-6"
+                className="grid grid-cols-1 md:grid-cols-2 gap-6"
               >
                 {/* Paper 1: RAG Abstention & Reliability */}
-                <div className="group rounded-3xl p-6 sm:p-8 border border-black/10 dark:border-white/10 bg-white/80 dark:bg-[#141414]/90 backdrop-blur-md shadow-sm hover:shadow-[0_12px_40px_rgba(182,0,168,0.12)] transition-all duration-500">
-                  <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
-                    <span className="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full text-xs font-bold uppercase tracking-widest bg-amber-500/15 text-amber-600 dark:text-amber-400 border border-amber-500/30 w-fit">
-                      <FileText className="w-3.5 h-3.5" />
-                      Under Review
-                    </span>
-                    <span className="text-xs font-mono text-black/50 dark:text-[#D7E2EA]/50">
-                      Financial Support RAG Benchmark
-                    </span>
+                <div className="group rounded-3xl p-6 sm:p-8 border border-black/10 dark:border-white/10 bg-white/80 dark:bg-[#141414]/90 backdrop-blur-md shadow-sm hover:shadow-[0_12px_40px_rgba(182,0,168,0.12)] transition-all duration-500 flex flex-col justify-between">
+                  <div>
+                    <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+                      <span className="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full text-xs font-bold uppercase tracking-widest bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 border border-emerald-500/30 w-fit">
+                        <Award className="w-3.5 h-3.5" />
+                        Accepted – ICICC 2027
+                      </span>
+                      <span className="text-xs font-mono text-black/50 dark:text-[#D7E2EA]/50">
+                        Financial Support RAG Benchmark
+                      </span>
+                    </div>
+                    <h3 className="text-lg sm:text-xl font-bold text-black dark:text-white leading-snug">
+                      When Should an AI Agent Say “I Don’t Know”? Evaluating Abstention and Reliability in a Financial Support RAG Agent
+                    </h3>
+                    <p className="mt-3 text-sm sm:text-base text-black/75 dark:text-[#D7E2EA]/85 font-light leading-relaxed">
+                      Built a behaviour-first benchmark of <span className="font-semibold text-[#B600A8]">150 banking queries</span> across 5 query types, evaluating each reply across 5 expected operational acts (answer, clarify, abstain, escalate, refuse) in a fixed RAG pipeline. Benchmarked 4 LLM configurations (DeepSeek and GLM across high &amp; low reasoning effort) over <span className="font-semibold text-[#B600A8]">600 replies</span> with 3-checker majority voting (<span className="font-semibold text-[#B600A8]">Fleiss&apos; kappa 0.62</span>; 19.5% miss rate). Open-sourced queries, codebook, and scripts on GitHub.
+                    </p>
                   </div>
-                  <h3 className="text-lg sm:text-xl font-bold text-black dark:text-white leading-snug">
-                    When Should an AI Agent Say “I Don’t Know”? Evaluating Abstention and Reliability in a Financial Support RAG Agent
-                  </h3>
-                  <p className="mt-3 text-sm sm:text-base text-black/75 dark:text-[#D7E2EA]/85 font-light leading-relaxed">
-                    Built a behaviour-first benchmark of <span className="font-semibold text-[#B600A8]">150 banking queries</span> across 5 query types, evaluating each reply across 5 expected operational acts (answer, clarify, abstain, escalate, refuse) in a fixed RAG pipeline. Benchmarked 4 LLM configurations (DeepSeek and GLM across high &amp; low reasoning effort) over <span className="font-semibold text-[#B600A8]">600 replies</span> with 3-checker majority voting (<span className="font-semibold text-[#B600A8]">Fleiss&apos; kappa 0.62</span>; 19.5% miss rate). Open-sourced queries, codebook, and scripts on GitHub.
-                  </p>
                   <div className="flex flex-wrap gap-2 mt-5 pt-4 border-t border-black/5 dark:border-white/5">
                     {['Agent Abstention & Reliability', 'RAG Pipeline Benchmark', 'DeepSeek & GLM', "Fleiss' Kappa (0.62)", '150 Banking Queries', 'Open Source'].map((tag) => (
                       <span key={tag} className="text-[11px] font-mono px-3 py-1 rounded-lg bg-black/5 dark:bg-white/5 border border-black/10 dark:border-white/10 text-black/80 dark:text-[#D7E2EA]/90">
@@ -402,22 +403,24 @@ export const ExperienceSection: React.FC = () => {
                 </div>
 
                 {/* Paper 2: Battery Digital Twins */}
-                <div className="group rounded-3xl p-6 sm:p-8 border border-black/10 dark:border-white/10 bg-white/80 dark:bg-[#141414]/90 backdrop-blur-md shadow-sm hover:shadow-[0_12px_40px_rgba(182,0,168,0.12)] transition-all duration-500">
-                  <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
-                    <span className="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full text-xs font-bold uppercase tracking-widest bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 border border-emerald-500/30 w-fit">
-                      <Award className="w-3.5 h-3.5" />
-                      Accepted
-                    </span>
-                    <span className="text-xs font-mono text-black/50 dark:text-[#D7E2EA]/50">
-                      Peer-Reviewed Research
-                    </span>
+                <div className="group rounded-3xl p-6 sm:p-8 border border-black/10 dark:border-white/10 bg-white/80 dark:bg-[#141414]/90 backdrop-blur-md shadow-sm hover:shadow-[0_12px_40px_rgba(182,0,168,0.12)] transition-all duration-500 flex flex-col justify-between">
+                  <div>
+                    <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+                      <span className="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full text-xs font-bold uppercase tracking-widest bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 border border-emerald-500/30 w-fit">
+                        <Award className="w-3.5 h-3.5" />
+                        Accepted – IIT Delhi
+                      </span>
+                      <span className="text-xs font-mono text-black/50 dark:text-[#D7E2EA]/50">
+                        Peer-Reviewed Research
+                      </span>
+                    </div>
+                    <h3 className="text-lg sm:text-xl font-bold text-black dark:text-white leading-snug">
+                      High-Fidelity Digital Twins: Explainable AI for Fleet-Wide Battery State-of-Health Prognostics in Industry 4.0
+                    </h3>
+                    <p className="mt-3 text-sm sm:text-base text-black/75 dark:text-[#D7E2EA]/85 font-light leading-relaxed">
+                      Pioneered an explainability-first digital twin combining a 2-layer Attention-LSTM with TimeSHAP pruning (<span className="font-semibold text-[#B600A8]">83% reduction</span>) for Battery State-of-Health (SoH) forecasting and sensor attribution. Achieved <span className="font-semibold text-[#B600A8]">RMSE 0.0359</span> and <span className="font-semibold text-[#B600A8]">R² 0.64</span> on the NASA dataset with Dockerized dual-explanation deployment.
+                    </p>
                   </div>
-                  <h3 className="text-lg sm:text-xl font-bold text-black dark:text-white leading-snug">
-                    High-Fidelity Digital Twins: Explainable AI for Fleet-Wide Battery State-of-Health Prognostics in Industry 4.0
-                  </h3>
-                  <p className="mt-3 text-sm sm:text-base text-black/75 dark:text-[#D7E2EA]/85 font-light leading-relaxed">
-                    Pioneered an explainability-first digital twin combining a 2-layer Attention-LSTM with TimeSHAP pruning (<span className="font-semibold text-[#B600A8]">83% reduction</span>) for Battery State-of-Health (SoH) forecasting and sensor attribution. Achieved <span className="font-semibold text-[#B600A8]">RMSE 0.0359</span> and <span className="font-semibold text-[#B600A8]">R² 0.64</span> on the NASA dataset with Dockerized dual-explanation deployment.
-                  </p>
                   <div className="flex flex-wrap gap-2 mt-5 pt-4 border-t border-black/5 dark:border-white/5">
                     {['Explainable AI', 'Attention-LSTM', 'TimeSHAP (83% Pruning)', 'NASA Dataset', 'Streamlit', 'Docker'].map((tag) => (
                       <span key={tag} className="text-[11px] font-mono px-3 py-1 rounded-lg bg-black/5 dark:bg-white/5 border border-black/10 dark:border-white/10 text-black/80 dark:text-[#D7E2EA]/90">
@@ -427,23 +430,25 @@ export const ExperienceSection: React.FC = () => {
                   </div>
                 </div>
 
-                {/* Paper 2 */}
-                <div className="group rounded-3xl p-6 sm:p-8 border border-black/10 dark:border-white/10 bg-white/80 dark:bg-[#141414]/90 backdrop-blur-md shadow-sm hover:shadow-[0_12px_40px_rgba(182,0,168,0.12)] transition-all duration-500">
-                  <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
-                    <span className="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full text-xs font-bold uppercase tracking-widest bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 border border-emerald-500/30 w-fit">
-                      <Award className="w-3.5 h-3.5" />
-                      Accepted
-                    </span>
-                    <span className="text-xs font-mono text-black/50 dark:text-[#D7E2EA]/50">
-                      Peer-Reviewed Research
-                    </span>
+                {/* Paper 3: Edge-Native Fault Detection */}
+                <div className="group rounded-3xl p-6 sm:p-8 border border-black/10 dark:border-white/10 bg-white/80 dark:bg-[#141414]/90 backdrop-blur-md shadow-sm hover:shadow-[0_12px_40px_rgba(182,0,168,0.12)] transition-all duration-500 flex flex-col justify-between">
+                  <div>
+                    <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+                      <span className="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full text-xs font-bold uppercase tracking-widest bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 border border-emerald-500/30 w-fit">
+                        <Award className="w-3.5 h-3.5" />
+                        Accepted – IIT Delhi
+                      </span>
+                      <span className="text-xs font-mono text-black/50 dark:text-[#D7E2EA]/50">
+                        Peer-Reviewed Research
+                      </span>
+                    </div>
+                    <h3 className="text-lg sm:text-xl font-bold text-black dark:text-white leading-snug">
+                      Edge-Native Fault Detection in Smart Inverters via End-to-End Graph Optimization
+                    </h3>
+                    <p className="mt-3 text-sm sm:text-base text-black/75 dark:text-[#D7E2EA]/85 font-light leading-relaxed">
+                      Engineered a novel architecture uniting physics-informed deep autoencoders, monolithic ONNX graph compilation, and INT8 quantization for real-time edge anomaly detection on solar smart inverters. Delivered <span className="font-semibold text-[#B600A8]">97.75% accuracy</span>, <span className="font-semibold text-[#B600A8]">72.34% compression</span>, and ultra-low <span className="font-semibold text-[#B600A8]">0.0686 ms latency</span>.
+                    </p>
                   </div>
-                  <h3 className="text-lg sm:text-xl font-bold text-black dark:text-white leading-snug">
-                    Edge-Native Fault Detection in Smart Inverters via End-to-End Graph Optimization
-                  </h3>
-                  <p className="mt-3 text-sm sm:text-base text-black/75 dark:text-[#D7E2EA]/85 font-light leading-relaxed">
-                    Engineered a novel architecture uniting physics-informed deep autoencoders, monolithic ONNX graph compilation, and INT8 quantization for real-time edge anomaly detection on solar smart inverters. Delivered <span className="font-semibold text-[#B600A8]">97.75% accuracy</span>, <span className="font-semibold text-[#B600A8]">72.34% compression</span>, and ultra-low <span className="font-semibold text-[#B600A8]">0.0686 ms latency</span>.
-                  </p>
                   <div className="flex flex-wrap gap-2 mt-5 pt-4 border-t border-black/5 dark:border-white/5">
                     {['Physics-Informed Autoencoders', 'ONNX INT8 Quantization', '97.75% Accuracy', '0.0686 ms Latency', 'Edge ML'].map((tag) => (
                       <span key={tag} className="text-[11px] font-mono px-3 py-1 rounded-lg bg-black/5 dark:bg-white/5 border border-black/10 dark:border-white/10 text-black/80 dark:text-[#D7E2EA]/90">
@@ -453,23 +458,25 @@ export const ExperienceSection: React.FC = () => {
                   </div>
                 </div>
 
-                {/* Paper 3 */}
-                <div className="group rounded-3xl p-6 sm:p-8 border border-black/10 dark:border-white/10 bg-white/80 dark:bg-[#141414]/90 backdrop-blur-md shadow-sm hover:shadow-[0_12px_40px_rgba(182,0,168,0.12)] transition-all duration-500">
-                  <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
-                    <span className="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full text-xs font-bold uppercase tracking-widest bg-amber-500/15 text-amber-600 dark:text-amber-400 border border-amber-500/30 w-fit">
-                      <FileText className="w-3.5 h-3.5" />
-                      Under Publication
-                    </span>
-                    <span className="text-xs font-mono text-black/50 dark:text-[#D7E2EA]/50">
-                      NLP &amp; Sentiment Modeling
-                    </span>
+                {/* Paper 4: GoEmotions */}
+                <div className="group rounded-3xl p-6 sm:p-8 border border-black/10 dark:border-white/10 bg-white/80 dark:bg-[#141414]/90 backdrop-blur-md shadow-sm hover:shadow-[0_12px_40px_rgba(182,0,168,0.12)] transition-all duration-500 flex flex-col justify-between">
+                  <div>
+                    <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+                      <span className="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full text-xs font-bold uppercase tracking-widest bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 border border-emerald-500/30 w-fit">
+                        <Award className="w-3.5 h-3.5" />
+                        Published
+                      </span>
+                      <span className="text-xs font-mono text-black/50 dark:text-[#D7E2EA]/50">
+                        NLP &amp; Sentiment Modeling
+                      </span>
+                    </div>
+                    <h3 className="text-lg sm:text-xl font-bold text-black dark:text-white leading-snug">
+                      Human-Centered Emotion Classification Using Classical Machine Learning Models on the GoEmotions Dataset
+                    </h3>
+                    <p className="mt-3 text-sm sm:text-base text-black/75 dark:text-[#D7E2EA]/85 font-light leading-relaxed">
+                      Conducted an extensive benchmark comparing classical ML models with Transformers (RoBERTa, DistilBERT) over 58K Reddit comments. Designed an Ekman mapping and spaCy NLP pipeline that achieves competitive precision while delivering <span className="font-semibold text-[#B600A8]">120x lower inference latency</span>.
+                    </p>
                   </div>
-                  <h3 className="text-lg sm:text-xl font-bold text-black dark:text-white leading-snug">
-                    Human-Centered Emotion Classification Using Classical Machine Learning Models on the GoEmotions Dataset
-                  </h3>
-                  <p className="mt-3 text-sm sm:text-base text-black/75 dark:text-[#D7E2EA]/85 font-light leading-relaxed">
-                    Conducted an extensive benchmark comparing classical ML models with Transformers (RoBERTa, DistilBERT) over 58K Reddit comments. Designed an Ekman mapping and spaCy NLP pipeline that achieves competitive precision while delivering <span className="font-semibold text-[#B600A8]">120x lower inference latency</span>.
-                  </p>
                   <div className="flex flex-wrap gap-2 mt-5 pt-4 border-t border-black/5 dark:border-white/5">
                     {['GoEmotions', 'Ekman Mapping', 'spaCy NLP', '120x Latency Reduction', 'Comparative Study'].map((tag) => (
                       <span key={tag} className="text-[11px] font-mono px-3 py-1 rounded-lg bg-black/5 dark:bg-white/5 border border-black/10 dark:border-white/10 text-black/80 dark:text-[#D7E2EA]/90">
