@@ -6,6 +6,17 @@ import { LiveProjectButton } from '../components/LiveProjectButton';
 const PROJECTS = [
   {
     num: "01",
+    category: "Multimodal Visual RAG & Abstention",
+    name: "OCR-Free Multimodal RAG Engine",
+    desc: "Production-grade OCR-free document Q&A engine with multi-vector visual retrieval (ColQwen2.5 & Qdrant MaxSim) and confidence-calibrated abstention, enabling natural-language PDF querying via OpenCode & Gemini API with sub-25ms retrieval latency, 39-test CI coverage, and grounded page-cited answers.",
+    tags: ["ColQwen2.5", "Qdrant", "Gemini API", "OpenCode", "FastAPI", "React", "Docker"],
+    image: "/images/OCR-free.png",
+    github: "https://github.com/Karanpr-18/OCR-free-multimodal-RAG-engine",
+    live: "https://ocr-free-rag.vercel.app/",
+    isOpenSource: true
+  },
+  {
+    num: "02",
     category: "Autonomous Multi-Agent Swarm & Graph RAG",
     name: "Career-Orbit",
     desc: "A fully autonomous multi-agent swarm and Graph RAG job hunter command center. Autonomously crawls job portals, evaluates fit via semantic scoring, auto-fills application forms with target email fallbacks, and tracks applications using a local Graph database with conversational RAG query capabilities.",
@@ -16,7 +27,7 @@ const PROJECTS = [
     isOpenSource: true
   },
   {
-    num: "02",
+    num: "03",
     category: "Multi-Agent Swarm Debate Engine",
     name: "TechHubAI",
     desc: "A next-generation multi-agent swarm debate engine to orchestrate and observe complex AI debates between independent LLM agents in a real-time interactive claymorphic environment. Features token optimization, pre-summarization, and sliding-window context compression.",
@@ -27,7 +38,7 @@ const PROJECTS = [
     isOpenSource: true
   },
   {
-    num: "03",
+    num: "04",
     category: "AI HR Platform",
     name: "Talent AI",
     desc: "AI-powered hiring platform with Gemini-based resume parsing, intelligent candidate scoring, and automated recruitment workflows.",
@@ -38,7 +49,7 @@ const PROJECTS = [
     isOpenSource: false
   },
   {
-    num: "04",
+    num: "05",
     category: "NLP Tool",
     name: "CV Job Matcher",
     desc: "NLP-based CV–job matching tool that scores resume relevance against job descriptions for fast recruitment filtering.",
@@ -49,7 +60,7 @@ const PROJECTS = [
     isOpenSource: false
   },
   {
-    num: "05",
+    num: "06",
     category: "Data Analytics & Pricing Model",
     name: "Used Car Project",
     desc: "End-to-end used car price analysis with EDA, SQL-based cleaning, and interactive client-side price prediction on GitHub Pages.",
@@ -60,7 +71,7 @@ const PROJECTS = [
     isOpenSource: false
   },
   {
-    num: "06",
+    num: "07",
     category: "NLP Platform",
     name: "AI News Analyser",
     desc: "News Intelligence Toolkit with three NLP models — Fake News Detection (89%), Hate Speech Detection (80%), and News Category Classification (89%) — deployed live.",
@@ -112,7 +123,7 @@ const ProjectCard: React.FC<ProjectCardProps> = ({ index, total, progress, num, 
     [1, targetScale]
   );
 
-  const topOffset = 96 + index * 28; // sticky top accumulates per card
+  const topOffset = 96 + index * 24; // sticky top accumulates per card
 
   return (
     <div

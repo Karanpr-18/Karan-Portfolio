@@ -1,6 +1,7 @@
 import React, { useRef, useState, useEffect } from 'react';
 
 const ROW1_IMAGES = [
+  "/images/OCR-free.png",
   "/images/career_orbit.png",
   "/images/techhubai.png",
   "/images/talent_ai.png",

@@ -112,6 +112,10 @@ const TECH_INFO: Record<string, { color: string; logoUrl?: string; svg?: React.R
     color: "#F05032",
     logoUrl: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"
   },
+  "DOCKER": {
+    color: "#2496ED",
+    logoUrl: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg"
+  },
   "POWER BI": {
     color: "#F2C811",
     logoUrl: "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/powerbi.svg"
@@ -203,7 +207,7 @@ const TECH_STACK = [
     name: "Databases & Tools",
     desc: "Relational, document, and vector-oriented databases optimized for fast retrieval, search, and development.",
     image: "/images/news_analyser.png",
-    tags: ["SurrealDB", "PostgreSQL", "Git", "Power BI", "Canva", "Linux", "Jupyter"]
+    tags: ["SurrealDB", "PostgreSQL", "Docker", "Git", "Power BI", "Canva", "Linux", "Jupyter"]
   },
 ];
 
